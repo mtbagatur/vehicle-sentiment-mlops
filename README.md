@@ -1,10 +1,10 @@
 # Vehicle & Sentiment MLOps
 
-Production-ready MLOps system combining vehicle inventory management and sentiment analysis.
+A demo that wires a small FastAPI service to MLflow, Prometheus, Grafana and GitHub Actions. The sentiment model is trained on 40 rows, so read it for the wiring, not for the model.
 
 [![CI/CD](https://github.com/mtbagatur/vehicle-sentiment-mlops/actions/workflows/pipeline.yml/badge.svg)](https://github.com/mtbagatur/vehicle-sentiment-mlops/actions)
 
-> Read the full article on Medium: [Building a Production-Ready MLOps System from Scratch](https://medium.com/@mtbagatur/building-a-production-ready-mlops-system-from-scratch-4d91f75be673)
+> Read the full article on Medium: [Building a Production-Shaped MLOps Reference Setup from Scratch](https://medium.com/@mtbagatur/building-a-production-ready-mlops-system-from-scratch-4d91f75be673)
 
 ---
 
