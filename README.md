@@ -96,10 +96,10 @@ pytest tests/ -v
 On every push to `main`:
 1. Run tests — pipeline stops if any test fails
 2. Build Docker image tagged with commit SHA
-3. Push to GitHub Container Registry
+3. Push to GitHub Container Registry, only when the repository variable `PUBLISH_IMAGE` is `true`
 4. Deploy to server via SSH
 
-Deployment runs only when the repository variable `DEPLOY_ENABLED` is `true`; it then needs the secrets `SERVER_HOST`, `SERVER_USER` and `SSH_PRIVATE_KEY`. Without them the deploy job is skipped and CI stays green.
+Pushing needs the repository to have write access to the `vehicle-sentiment-api` package (package settings, Manage Actions access). Deployment also needs `DEPLOY_ENABLED` set to `true` and the secrets `SERVER_HOST`, `SERVER_USER` and `SSH_PRIVATE_KEY`. Without these variables CI still runs the tests and the Docker build, skips push and deploy, and stays green.
 
 ---
 
